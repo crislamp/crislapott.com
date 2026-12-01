@@ -74,7 +74,6 @@ const pairs = [
   [">Impact</div>", ">Impacto</div>"],
   [">The context</div>", ">O contexto</div>"],
   [">What I built</div>", ">O que construí</div>"],
-  [">What I'm building</div>", ">O que estou construindo</div>"],
   [">How it works</div>", ">Como funciona</div>"],
   [">How AI was used</div>", ">Como usei IA</div>"],
   [">Solution</div>", ">Solução</div>"],
@@ -82,8 +81,8 @@ const pairs = [
 
   // ---------- case 01 OCC ----------
   ["06 · LATAM Marketplace · 2020–2023", "06 · Marketplace LATAM · 2020–2023"],
-  ["Hundreds of thousands saved/yr · &lt;5 min response · 9 countries",
-   "Centenas de milhares economizados/ano · resposta &lt;5 min · 9 países"],
+  ["Hundreds of thousands saved/yr · &lt;15 min response · 9 countries",
+   "Centenas de milhares economizados/ano · resposta &lt;15 min · 9 países"],
   ["A large LATAM marketplace's operations were reactive by design. When a restaurant integration failed, a payment processor went down, or supply-demand imbalances spiked, the ops team discovered problems through <strong>customer complaints — not early detection</strong>. Incident response took over an hour. By then, hundreds of orders were affected and recovery costs were high. No centralized monitoring, no automation, no shared playbook across countries.",
    "A operação de um grande marketplace da América Latina era reativa por natureza. Quando uma integração de restaurante caía, um processador de pagamento saía do ar ou o desequilíbrio entre oferta e demanda disparava, o time descobria os problemas pelas <strong>reclamações dos clientes — não por detecção antecipada</strong>. Responder a um incidente levava mais de uma hora. A essa altura, centenas de pedidos já tinham sido afetados e o custo de recuperação era alto. Sem monitoramento centralizado, sem automação, sem um playbook comum entre os países."],
   ["Rather than patching individual problems, I focused on building infrastructure for proactive operations — a system that could detect anomalies in real time, route them to the right people, and resolve them before they escalated. <strong>Foundation before headcount</strong>: tooling first, then team structure.",
@@ -182,9 +181,9 @@ const pairs = [
   [">HOTZONE SCORE</div>", ">PONTUAÇÃO HOTZONE</div>"],
 
   // ---------- case 05 fraud ----------
-  ["03 · Personal project · In progress", "03 · Projeto pessoal · Em andamento"],
+  ["03 · AI project · In production", "03 · Projeto de IA · Em produção"],
   [">AI Fraud-Detection — Driver Onboarding Pipeline</div>", ">Detecção de Fraude com IA — Pipeline de Cadastro de Entregadores</div>"],
-  ["Self-initiated · Claude Code · Python · In progress", "Iniciativa própria · Claude Code · Python · Em andamento"],
+  ["88% less manual review · Claude Code · Python · In production", "88% menos revisão manual · Claude Code · Python · Em produção"],
   [">⚡ AI-native build · Claude Code</span>", ">⚡ Construção AI-native · Claude Code</span>"],
   ["Delivery platforms in LATAM face a growing threat during driver onboarding: <strong>synthetic-identity fraud</strong> — AI-generated profile photos reused across multiple fraudulent driver registrations under different documents. Manual fraud review is slow, inconsistent, and doesn't scale. No automated system existed to detect fraud rings across applications.",
    "As plataformas de delivery na América Latina enfrentam uma ameaça crescente no cadastro de entregadores: <strong>fraude de identidade sintética</strong> — fotos de perfil geradas por IA reutilizadas em vários cadastros fraudulentos sob documentos diferentes. A revisão manual de fraude é lenta, inconsistente e não escala. Não existia sistema automatizado para detectar quadrilhas de fraude entre os cadastros."],
@@ -198,6 +197,8 @@ const pairs = [
    "<strong>Saída em score de risco, não decisão binária</strong> — o sistema entrega um score de risco e um resumo de evidências para revisão humana, em vez de rejeitar cadastros automaticamente, mantendo uma pessoa no circuito para os casos limítrofes."],
   ["Claude Code as the primary development partner: scaffolding the pipeline architecture, iterating on the OCR validation logic, debugging embedding comparisons, and reviewing the risk-scoring model. This is consistent with my AI-first building approach — AI as co-pilot from architecture to implementation.",
    "Claude Code como parceiro principal de desenvolvimento: estruturando a arquitetura do pipeline, iterando na lógica de validação de OCR, depurando as comparações de embedding e revisando o modelo de risk scoring. Isso é coerente com a minha forma AI-first de construir — a IA como copiloto da arquitetura à implementação."],
+  [">Manual review eliminated</div>", ">Da revisão manual eliminada</div>"],
+  [">Of registrations go to a person, who makes the final call</div>", ">Dos cadastros vão para uma pessoa, que toma a decisão final</div>"],
   [">Facial recognition embeddings</span>", ">Embeddings de reconhecimento facial</span>"],
   [">Risk scoring logic</span>", ">Lógica de risk scoring</span>"],
 
@@ -293,8 +294,8 @@ const pairs = [
   [">Operations Assistant</div>", ">Assistente de Operações</div>"],
   ["Built and scaled a real-time monitoring platform across 9 LATAM countries. Owned roadmap for internal ops platforms — alerting, automation bots, monitoring dashboards. Shipped VoIP integration (Amazon Chime) to 80% of users. Built AI-powered evidence scoring for Order Not Delivered, saving $20K/month. Led cancellations UX redesign saving 1,700 orders/week.",
    "Construí e escalei uma plataforma de monitoramento em tempo real em 9 países da América Latina. Dona do roadmap das plataformas internas de operação — alertas, bots de automação, dashboards de monitoramento. Entreguei a integração VoIP (Amazon Chime) para 80% dos usuários. Criei o scoring de evidências com IA para Pedido Não Entregue, economizando US$ 20 mil/mês. Liderei o redesenho da UX de cancelamentos, salvando 1.700 pedidos/semana."],
-  ["Built the Ops Control Center from scratch — reducing incident response from 1+ hour to under 5 minutes across 9 countries. Developed 50+ real-time marketplace alerts. Reduced operational headcount from 150 to 30 through automation, generating $500K/year in savings.",
-   "Construí o Ops Control Center do zero — reduzindo a resposta a incidentes de mais de 1 hora para menos de 5 minutos em 9 países. Desenvolvi mais de 50 alertas de marketplace em tempo real. Reduzi o headcount operacional de 150 para 30 via automação, gerando US$ 500 mil/ano de economia."],
+  ["Built the Ops Control Center from scratch — reducing incident response from 1+ hour to under 15 minutes across 9 countries. Developed 50+ real-time marketplace alerts. Reduced operational headcount from 150 to 30 through automation, generating $500K/year in savings.",
+   "Construí o Ops Control Center do zero — reduzindo a resposta a incidentes de mais de 1 hora para menos de 15 minutos em 9 países. Desenvolvi mais de 50 alertas de marketplace em tempo real. Reduzi o headcount operacional de 150 para 30 via automação, gerando US$ 500 mil/ano de economia."],
   ["Achieved the lowest cancellation rate among all Brazilian cities under direct management — establishing Porto Alegre as a national benchmark for live operations. Conceptualized processes later scaled to multiple Brazilian states.",
    "Alcancei a menor taxa de cancelamento entre todas as cidades brasileiras sob gestão direta — estabelecendo Porto Alegre como referência nacional em operação ao vivo. Concebi processos depois escalados para vários estados do Brasil."],
   ["Supported courier onboarding and troubleshooting. Built early analytical skills by identifying recurring courier pain points and escalating patterns to the operations team.",

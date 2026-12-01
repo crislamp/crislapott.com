@@ -328,7 +328,7 @@ nav {
   overflow: hidden;
   transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1);
 }
-.case.open .case-body { max-height: 1200px; }
+.case.open .case-body { max-height: 4000px; }
 .case-content { padding: 0 2rem 2rem; }
 .case-content hr { border: none; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
 .case-section-label {
@@ -974,9 +974,9 @@ footer {
       <div class="case" id="case-fraud">
         <div class="case-header" onclick="toggleCase('case-fraud')">
           <div class="case-header-left">
-            <div class="case-num">03 · Projeto pessoal · Em andamento</div>
+            <div class="case-num">03 · Projeto de IA · Em produção</div>
             <div class="case-name">Detecção de Fraude com IA — Pipeline de Cadastro de Entregadores</div>
-            <span class="case-metric">Iniciativa própria · Claude Code · Python · Em andamento</span>
+            <span class="case-metric">88% menos revisão manual · Claude Code · Python · Em produção</span>
           </div>
           <div class="case-toggle">+</div>
         </div>
@@ -986,7 +986,7 @@ footer {
             <div class="case-section-label">O problema</div>
             <p>As plataformas de delivery na América Latina enfrentam uma ameaça crescente no cadastro de entregadores: <strong>fraude de identidade sintética</strong> — fotos de perfil geradas por IA reutilizadas em vários cadastros fraudulentos sob documentos diferentes. A revisão manual de fraude é lenta, inconsistente e não escala. Não existia sistema automatizado para detectar quadrilhas de fraude entre os cadastros.</p>
             <hr/>
-            <div class="case-section-label">O que estou construindo</div>
+            <div class="case-section-label">O que construí</div>
             <p>Um pipeline de detecção de fraude de ponta a ponta com três camadas de defesa: <strong>validação cruzada de OCR dos documentos</strong> para pegar inconsistências entre os documentos enviados; <strong>detecção de imagens geradas por IA</strong> para sinalizar fotos de perfil sintéticas; e <strong>deduplicação por embedding facial</strong> para expor quadrilhas — o mesmo rosto cadastrado sob várias identidades diferentes.</p>
             <hr/>
             <div class="case-section-label">Decisões-chave</div>
@@ -996,6 +996,18 @@ footer {
             <hr/>
             <div class="case-section-label">Como usei IA</div>
             <p>Claude Code como parceiro principal de desenvolvimento: estruturando a arquitetura do pipeline, iterando na lógica de validação de OCR, depurando as comparações de embedding e revisando o modelo de risk scoring. Isso é coerente com a minha forma AI-first de construir — a IA como copiloto da arquitetura à implementação.</p>
+            <hr/>
+            <div class="case-section-label">Impacto</div>
+            <div class="metrics-grid">
+              <div class="metric-item">
+                <div class="metric-value">88%</div>
+                <div class="metric-label">Da revisão manual eliminada</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">~12%</div>
+                <div class="metric-label">Dos cadastros vão para uma pessoa, que toma a decisão final</div>
+              </div>
+            </div>
             <hr/>
             <div class="case-section-label">Stack</div>
             <div class="tools-row">
@@ -1134,7 +1146,7 @@ footer {
           <div class="case-header-left">
             <div class="case-num">06 · Marketplace LATAM · 2020–2023</div>
             <div class="case-name">Ops Control Center (OCC)</div>
-            <span class="case-metric">Centenas de milhares economizados/ano · resposta &lt;5 min · 9 países</span>
+            <span class="case-metric">Centenas de milhares economizados/ano · resposta &lt;15 min · 9 países</span>
           </div>
           <div class="case-toggle">+</div>
         </div>
@@ -1157,7 +1169,7 @@ footer {
             <div class="case-section-label">Impacto</div>
             <div class="metrics-grid">
               <div class="metric-item">
-                <div class="metric-value">&lt;5 min</div>
+                <div class="metric-value">&lt;15 min</div>
                 <div class="metric-label">Resposta a incidentes (de 1+ hora)</div>
               </div>
               <div class="metric-item">
@@ -1385,7 +1397,7 @@ footer {
         <div class="tl-dot"></div>
         <div class="tl-right">
           <div class="tl-role">Líder de Operações</div>
-          <div class="tl-desc">Construí o Ops Control Center do zero — reduzindo a resposta a incidentes de mais de 1 hora para menos de 5 minutos em 9 países. Desenvolvi mais de 50 alertas de marketplace em tempo real. Reduzi o headcount operacional de 150 para 30 via automação, gerando US$ 500 mil/ano de economia.</div>
+          <div class="tl-desc">Construí o Ops Control Center do zero — reduzindo a resposta a incidentes de mais de 1 hora para menos de 15 minutos em 9 países. Desenvolvi mais de 50 alertas de marketplace em tempo real. Reduzi o headcount operacional de 150 para 30 via automação, gerando US$ 500 mil/ano de economia.</div>
         </div>
       </div>
       <div class="tl-item">

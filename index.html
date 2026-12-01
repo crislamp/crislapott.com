@@ -328,7 +328,7 @@ nav {
   overflow: hidden;
   transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1);
 }
-.case.open .case-body { max-height: 1200px; }
+.case.open .case-body { max-height: 4000px; }
 .case-content { padding: 0 2rem 2rem; }
 .case-content hr { border: none; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
 .case-section-label {
@@ -974,9 +974,9 @@ footer {
       <div class="case" id="case-fraud">
         <div class="case-header" onclick="toggleCase('case-fraud')">
           <div class="case-header-left">
-            <div class="case-num">03 · Personal project · In progress</div>
+            <div class="case-num">03 · AI project · In production</div>
             <div class="case-name">AI Fraud-Detection — Driver Onboarding Pipeline</div>
-            <span class="case-metric">Self-initiated · Claude Code · Python · In progress</span>
+            <span class="case-metric">88% less manual review · Claude Code · Python · In production</span>
           </div>
           <div class="case-toggle">+</div>
         </div>
@@ -986,7 +986,7 @@ footer {
             <div class="case-section-label">The problem</div>
             <p>Delivery platforms in LATAM face a growing threat during driver onboarding: <strong>synthetic-identity fraud</strong> — AI-generated profile photos reused across multiple fraudulent driver registrations under different documents. Manual fraud review is slow, inconsistent, and doesn't scale. No automated system existed to detect fraud rings across applications.</p>
             <hr/>
-            <div class="case-section-label">What I'm building</div>
+            <div class="case-section-label">What I built</div>
             <p>An end-to-end fraud-detection pipeline covering three layers of defense: <strong>document OCR cross-validation</strong> to catch inconsistencies between submitted documents; <strong>AI-generated image detection</strong> to flag synthetic profile photos; and <strong>facial-embedding deduplication</strong> to surface fraud rings — the same face registered under multiple different identities.</p>
             <hr/>
             <div class="case-section-label">Key decisions</div>
@@ -996,6 +996,18 @@ footer {
             <hr/>
             <div class="case-section-label">How AI was used</div>
             <p>Claude Code as the primary development partner: scaffolding the pipeline architecture, iterating on the OCR validation logic, debugging embedding comparisons, and reviewing the risk-scoring model. This is consistent with my AI-first building approach — AI as co-pilot from architecture to implementation.</p>
+            <hr/>
+            <div class="case-section-label">Impact</div>
+            <div class="metrics-grid">
+              <div class="metric-item">
+                <div class="metric-value">88%</div>
+                <div class="metric-label">Manual review eliminated</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">~12%</div>
+                <div class="metric-label">Of registrations go to a person, who makes the final call</div>
+              </div>
+            </div>
             <hr/>
             <div class="case-section-label">Stack</div>
             <div class="tools-row">
@@ -1134,7 +1146,7 @@ footer {
           <div class="case-header-left">
             <div class="case-num">06 · LATAM Marketplace · 2020–2023</div>
             <div class="case-name">Ops Control Center (OCC)</div>
-            <span class="case-metric">Hundreds of thousands saved/yr · &lt;5 min response · 9 countries</span>
+            <span class="case-metric">Hundreds of thousands saved/yr · &lt;15 min response · 9 countries</span>
           </div>
           <div class="case-toggle">+</div>
         </div>
@@ -1157,7 +1169,7 @@ footer {
             <div class="case-section-label">Impact</div>
             <div class="metrics-grid">
               <div class="metric-item">
-                <div class="metric-value">&lt;5 min</div>
+                <div class="metric-value">&lt;15 min</div>
                 <div class="metric-label">Incident response (from 1+ hour)</div>
               </div>
               <div class="metric-item">
@@ -1385,7 +1397,7 @@ footer {
         <div class="tl-dot"></div>
         <div class="tl-right">
           <div class="tl-role">Operations Lead</div>
-          <div class="tl-desc">Built the Ops Control Center from scratch — reducing incident response from 1+ hour to under 5 minutes across 9 countries. Developed 50+ real-time marketplace alerts. Reduced operational headcount from 150 to 30 through automation, generating $500K/year in savings.</div>
+          <div class="tl-desc">Built the Ops Control Center from scratch — reducing incident response from 1+ hour to under 15 minutes across 9 countries. Developed 50+ real-time marketplace alerts. Reduced operational headcount from 150 to 30 through automation, generating $500K/year in savings.</div>
         </div>
       </div>
       <div class="tl-item">
