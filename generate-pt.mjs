@@ -282,7 +282,6 @@ const pairs = [
 
   // ---------- career ----------
   [">Career path</div>", ">Trajetória</div>"],
-  [">8 years at Rappi</h2>", ">8 anos de Rappi</h2>"],
   ["From field operations in Porto Alegre to product ownership across 9 countries. Every role built on the one before it.",
    "Da operação de campo em Porto Alegre à responsabilidade por produto em 9 países. Cada cargo construído em cima do anterior."],
   [">2022 – Jun 2026</div>", ">2022 – jun 2026</div>"],
@@ -321,6 +320,15 @@ const pairs = [
   ["</div>Occasional travel to São Paulo</div>", "</div>Viagens ocasionais a São Paulo</div>"],
   ["</div>UTC-3 · trilingual</div>", "</div>UTC-3 · trilíngue</div>"],
 
+  // ---------- career: MICG + Pott ----------
+  ["Nov 2026 – Present", "Nov 2026 – Presente"],
+  ["Founder · <a href=\"https://studio.crislapott.com\" target=\"_blank\" rel=\"noopener\">Pott Product Studio</a>", "Fundadora · <a href=\"https://studio.crislapott.com\" target=\"_blank\" rel=\"noopener\">Pott Product Studio</a>"],
+  ["AI assistants for WhatsApp and Instagram, quick websites and process automation for small businesses in Porto Alegre and southern Brazil, each delivered in two weekends at a fixed price.", "Atendentes de IA para WhatsApp e Instagram, sites rápidos e automação de processos para pequenos negócios de Porto Alegre e do Rio Grande do Sul, entregues em dois fins de semana com valor fechado."],
+  ["Oct 2026 – Present", "Out 2026 – Presente"],
+  ["Associate &amp; AI Builder · <a href=\"https://www.mutualinvestmentandconsultinggroup.com/consulting#inicio\" target=\"_blank\" rel=\"noopener\">Mutual Investment and Consulting Group</a>", "Associada &amp; AI Builder · <a href=\"https://www.mutualinvestmentandconsultinggroup.com/consulting#inicio\" target=\"_blank\" rel=\"noopener\">Mutual Investment and Consulting Group</a>"],
+  ["Client prospecting, online positioning and SEO for the firm, and building AI solutions for its clients. For an industrial packaging manufacturer in Colombia, I led the project from process diagnosis to delivery. I built a system that runs from inventory to dispatch, with each order's timeline split into stages by department: sales, production, logistics and accounting each have a dedicated module that plugs into the whole. Plus a hierarchy of AI agents on WhatsApp that automates the sales team's work on quotes, product information and order status follow-up, in production since November 2026.", "Prospecção de clientes, posicionamento online e SEO da consultoria, além de construir soluções com IA para os clientes. Para uma indústria de embalagens na Colômbia, liderei o projeto do diagnóstico de processos à entrega. Criei um sistema que vai do inventário ao despacho, com a linha do tempo de cada pedido dividida em etapas por setor: comercial, produção, logística e contabilidade têm cada um seu módulo dedicado, que se integra ao todo. E uma hierarquia de agentes de IA no WhatsApp que automatiza o trabalho do comercial em cotação, informações de produto e acompanhamento do status do pedido, em produção desde novembro de 2026."],
+  ["8+ years turning complex operations into products", "8+ anos transformando operações complexas em produto"],
+  ["From field operations in Porto Alegre to product ownership across 9 countries, and now AI solutions and growth work for companies in Brazil and Colombia. Every role built on the one before it.", "Da operação de campo em Porto Alegre à responsabilidade por produto em 9 países, e agora soluções com IA e crescimento para empresas no Brasil e na Colômbia. Cada cargo construído em cima do anterior."],
   // ---------- footer + demo buttons ----------
   ["Built with HTML · Hosted on GitHub Pages", "Feito com HTML · Hospedado no GitHub Pages"],
   ["⏸ Pause", "⏸ Pausar"],
